@@ -1,47 +1,5 @@
 const PROPOSALS = [
   {
-    id: "plan-a-hybrid",
-    code: "Plan A",
-    title: "ハイブリッド型（2.5Dパララックス × 白ベース）",
-    subtitle: "jass-hp-performance / A案",
-    url: "./plans/plan-a-hybrid/index.html",
-    description:
-      "ファーストビュー上段に3層の2.5Dパララックス演出を配置し、下段は読みやすい白ベースのコーポレート構成にまとめたバランス型。",
-    categories: ["parallax", "light"],
-    tags: ["上段2.5Dパララックス", "白ベース", "Studio Paper Editorial"],
-    colors: [
-      { name: "White", hex: "#ffffff" },
-      { name: "Cotton", hex: "#f9f6f3" },
-      { name: "Ink", hex: "#1a1a23" },
-      { name: "Coral", hex: "#fd6262" },
-      { name: "Crimson", hex: "#d93838" }
-    ],
-    colorSummary: "白・コットン地 × 墨色 × コーラル赤",
-    fonts: "Zen Kaku Gothic New / Plus Jakarta Sans / Fragment Mono",
-    motion: "上段のみ3層2.5Dパララックス、下段は通常スクロール"
-  },
-  {
-    id: "plan-b-parallax",
-    code: "Plan B",
-    title: "フル・パララックス型（5シーン没入体験）",
-    subtitle: "jass-hp-parallax / B案",
-    url: "./plans/plan-b-parallax/index.html",
-    description:
-      "5つのシーン全体で2.5Dパララックスを展開するストーリーテリング型。スクロールに連動した奥行きと没入感でブランドを強く印象づけます。",
-    categories: ["parallax", "light"],
-    tags: ["フル5シーン2.5D", "没入ストーリー", "Studio Paper Editorial"],
-    colors: [
-      { name: "Surface", hex: "#ffffff" },
-      { name: "Paper", hex: "#f9f6f3" },
-      { name: "Sand", hex: "#f4eee8" },
-      { name: "Ink", hex: "#1a1a23" },
-      { name: "Coral", hex: "#fd6262" }
-    ],
-    colorSummary: "紙・サンド系グラデーション × 墨色 × コーラル",
-    fonts: "Zen Kaku Gothic New / Plus Jakarta Sans / Fragment Mono",
-    motion: "全面5シーンの2.5Dパララックス連動スクロール"
-  },
-  {
     id: "plan-c-editorial",
     code: "Plan C",
     title: "クワイエット・エディトリアル型（非パララックス）",
