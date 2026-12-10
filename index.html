@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>株式会社JASS HP デザイン案ショーケース｜全6案 比較ポータル</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Fragment+Mono&family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Plus+Jakarta+Sans:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">JASS, inc.</span>
+        <span class="brand-sub">HP Design Proposals</span>
+      </div>
+      <nav class="header-nav" aria-label="ページ内ナビゲーション">
+        <a href="#proposals">全6案一覧</a>
+        <a href="#matrix">デザイン比較表</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="hero-kicker">DESIGN SHOWCASE &amp; COMPARISON</p>
+        <h1 class="hero-title">株式会社JASS HPデザイン案<br />全6案 統合レビューポータル</h1>
+        <p class="hero-lead">
+          パララックス演出・エディトリアル・キネティックタイポグラフィ・シアトリカルダークなど、方向性の異なる6つのデザイン案を一覧で比較・実機プレビューできます。各カードのカラーパレット・書体・演出仕様からデザインの意図を確認してください。
+        </p>
+
+        <div class="filter-bar" role="tablist" aria-label="デザイン案の絞り込み">
+          <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">すべて (6)</button>
+          <button class="filter-btn" data-filter="parallax" role="tab" aria-selected="false">パララックスあり (3)</button>
+          <button class="filter-btn" data-filter="static" role="tab" aria-selected="false">非パララックス (3)</button>
+          <button class="filter-btn" data-filter="light" role="tab" aria-selected="false">ライトベース (5)</button>
+          <button class="filter-btn" data-filter="dark" role="tab" aria-selected="false">ダーク・シアトリカル (1)</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="proposals" class="proposals-section">
+      <div class="container">
+        <div id="proposals-grid" class="proposals-grid"></div>
+      </div>
+    </section>
+
+    <section id="matrix" class="matrix-section">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">DESIGN MATRIX</p>
+          <h2 class="section-title">デザインシステム比較表</h2>
+          <p class="section-desc">配色・タイポグラフィ・スクロール演出・ブランド印象の違いを横並びで比較できます。</p>
+        </div>
+        <div class="table-wrap">
+          <table class="matrix-table">
+            <thead>
+              <tr>
+                <th>案</th>
+                <th>方向性・コンセプト</th>
+                <th>カラー設計</th>
+                <th>タイポグラフィ</th>
+                <th>スクロール / 演出</th>
+                <th>リンク</th>
+              </tr>
+            </thead>
+            <tbody id="matrix-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>JASS, inc. Corporate Site Proposals — Unified GitHub Pages Showcase</p>
+    </div>
+  </footer>
+
+  <!-- Interactive Comparison Modal -->
+  <div id="preview-modal" class="modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="デザイン案プレビュー">
+    <div class="modal-bar">
+      <div class="modal-tabs" id="modal-tabs" role="tablist"></div>
+      <div class="modal-controls">
+        <div class="viewport-switch" role="group" aria-label="表示幅切替">
+          <button class="vp-btn is-active" data-vp="desktop" title="デスクトップ表示">PC</button>
+          <button class="vp-btn" data-vp="tablet" title="タブレット表示 (768px)">Tablet</button>
+          <button class="vp-btn" data-vp="mobile" title="スマートフォン表示 (390px)">SP</button>
+        </div>
+        <a id="modal-open-tab" class="btn-outline" href="#" target="_blank" rel="noopener noreferrer">別タブで開く ↗</a>
+        <button id="modal-close" class="btn-close" aria-label="閉じる">✕</button>
+      </div>
+    </div>
+    <div class="modal-body">
+      <div id="modal-stage" class="modal-stage is-desktop">
+        <iframe id="modal-iframe" title="デザイン案ライブプレビュー"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

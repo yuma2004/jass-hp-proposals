@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="ja" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>株式会社JASS（JASS, inc.）｜Your Sales Growth Partner. — ASP事業「JASSNET」</title>
+  <meta name="description" content="株式会社JASS（JASS, inc.）は、かけた広告費の約2倍の売上リターンを目標に、1社1社と伴走する成果報酬型広告プラットフォーム「JASSNET」を運営しています。">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231a1a23'/%3E%3Ctext x='6' y='23' font-family='Arial' font-weight='700' font-size='18' fill='%23ffffff'%3EJ%3C/text%3E%3Ccircle cx='23' cy='21' r='3.2' fill='%23fd6262'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fragment+Mono&amp;family=Plus+Jakarta+Sans:wght@500;700;800&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.className = document.documentElement.className.replace('no-js', 'js');</script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div id="top" class="top-anchor" tabindex="-1"></div>
+  <a class="skip-link" href="#main">メインコンテンツへスキップ</a>
+
+  <!-- ============ 共有SVG定義（成果報酬フロー接続線のマーカーのみ） ============ -->
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <marker id="mk-arrow-coral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M1 1 L9 5 L1 9" fill="none" stroke="#fd6262" stroke-width="1.8"/>
+      </marker>
+      <marker id="mk-arrow-rule" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M1 1 L9 5 L1 9" fill="none" stroke="#ccccce" stroke-width="1.6"/>
+      </marker>
+    </defs>
+  </svg>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="wordmark" href="#top" aria-label="JASS, inc. ページ先頭へ">
+        <span class="wordmark__text">JASS<span class="wordmark__dot" aria-hidden="true"></span><span class="wordmark__sub">, inc.</span></span>
+      </a>
+      <nav class="gnav" aria-label="グローバルナビゲーション">
+        <ul class="gnav__list">
+          <li><a class="gnav__link" href="#jassnet">JASSNET</a></li>
+          <li><a class="gnav__link" href="#market">市場データ</a></li>
+          <li><a class="gnav__link" href="#works">取引事例</a></li>
+          <li><a class="gnav__link" href="#news">お知らせ</a></li>
+          <li><a class="gnav__link" href="#company">会社概要</a></li>
+          <li><a class="gnav__link" href="#contact">お問い合わせ</a></li>
+        </ul>
+      </nav>
+      <a class="btn-login" href="https://asp.jass-inc.com/" target="_blank" rel="noopener noreferrer">
+        JASSNETログイン<span class="btn-login__arrow" aria-hidden="true">↗</span><span class="sr-only">（新しいタブで開きます）</span>
+      </a>
+      <button class="hamburger" type="button" aria-expanded="false" aria-controls="drawer" data-drawer-open>
+        <span class="hamburger__lines" aria-hidden="true"><span></span><span></span></span>
+        <span class="sr-only">メニューを開く</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ MOBILE DRAWER ============ -->
+  <div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="サイトメニュー" hidden>
+    <div class="drawer__head">
+      <span class="wordmark wordmark--static" aria-hidden="true"><span class="wordmark__text">JASS<span class="wordmark__dot"></span><span class="wordmark__sub">, inc.</span></span></span>
+      <button class="drawer__close" type="button" data-drawer-close>
+        <span class="drawer__close-icon" aria-hidden="true"></span>
+        <span class="sr-only">メニューを閉じる</span>
+      </button>
+    </div>
+    <nav class="drawer__nav" aria-label="モバイルナビゲーション">
+      <ol class="drawer__list">
+        <li><a class="drawer__link" href="#jassnet"><span class="drawer__no" aria-hidden="true">01</span>JASSNET</a></li>
+        <li><a class="drawer__link" href="#market"><span class="drawer__no" aria-hidden="true">02</span>市場データ</a></li>
+        <li><a class="drawer__link" href="#works"><span class="drawer__no" aria-hidden="true">03</span>取引事例</a></li>
+        <li><a class="drawer__link" href="#news"><span class="drawer__no" aria-hidden="true">04</span>お知らせ</a></li>
+        <li><a class="drawer__link" href="#company"><span class="drawer__no" aria-hidden="true">05</span>会社概要</a></li>
+        <li><a class="drawer__link" href="#contact"><span class="drawer__no" aria-hidden="true">06</span>お問い合わせ</a></li>
+      </ol>
+    </nav>
+    <div class="drawer__foot">
+      <a class="btn btn--primary btn--block" href="https://asp.jass-inc.com/" target="_blank" rel="noopener noreferrer">
+        <span>JASSNETログイン</span><span class="btn__badge" aria-hidden="true"><span class="btn__glyph">↗</span></span><span class="sr-only">（新しいタブで開きます）</span>
+      </a>
+      <div class="drawer__direct">
+        <a class="drawer__direct-link" href="tel:05017215801"><span class="mono-label">TEL</span><span class="tnum">050-1721-5801</span></a>
+        <a class="drawer__direct-link" href="mailto:contact@jass-inc.com"><span class="mono-label">MAIL</span>contact@jass-inc.com</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ============ 00 HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__grid-bg" aria-hidden="true"></div>
+      <div class="hero__inner container">
+        <div class="hero__copy">
+          <p class="index-label hero__index"><span class="index-label__dot" aria-hidden="true"></span>[00 / ASP PERFORMANCE ARCHITECTURE]</p>
+          <h1 class="hero__title" id="hero-title" lang="en" aria-label="Your Sales Growth Partner.">
+            <span class="kt-line" aria-hidden="true"><span class="kt-inner" style="--d:0">Your Sales</span></span>
+            <span class="kt-line" aria-hidden="true"><span class="kt-inner kt-outline" style="--d:1">Growth</span></span>
+            <span class="kt-line" aria-hidden="true"><span class="kt-inner" style="--d:2">Partner<span class="kt-dot">.</span></span></span>
+          </h1>
+          <p class="hero__lead">
+            <strong class="hero__lead-strong">かけた広告費の約2倍の売上リターン</strong>を目標に、1社1社と伴走する成果報酬型広告プラットフォーム「JASSNET」。
+          </p>
+          <div class="hero__issues">
+            <p class="hero__issues-label"><span class="mono-label">ISSUE</span>こんな課題に</p>
+            <ul class="hero__issues-list">
+              <li class="issue-chip"><span class="issue-chip__mark" aria-hidden="true">“</span>売上を上げたいが広告費が足りない</li>
+              <li class="issue-chip"><span class="issue-chip__mark" aria-hidden="true">“</span>売上は伸びているが広告費が足りない</li>
+            </ul>
+          </div>
+          <div class="hero__ctas">
+            <a class="btn btn--primary" href="#contact">
+              <span>お問い合わせ・ご相談</span>
+              <span class="btn__badge" aria-hidden="true"><span class="btn__glyph">→</span></span>
+            </a>
+            <a class="btn btn--outline" href="https://asp.jass-inc.com/" target="_blank" rel="noopener noreferrer">
+              <span>JASSNETログイン ↗</span>
+              <span class="sr-only">（新しいタブで開きます）</span>
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero-art" aria-labelledby="hero-art-cap">
+          <div class="hero-art__frame">
+            <img class="hero-art__img" src="assets/hero-agency.webp" width="683" height="1024" alt="高層ビルのガラス張りスカイブリッジ。人々のシルエットの向こうに都市の街並みが広がっている。" fetchpriority="high" decoding="async">
+            <span class="hero-art__crop hero-art__crop--tl" aria-hidden="true"></span>
+            <span class="hero-art__crop hero-art__crop--br" aria-hidden="true"></span>
+
+            <!-- DOM editorial annotations -->
+            <p class="hero-art__note hero-art__note--target"><span class="hero-art__key">TARGET</span><span class="hero-art__val">約2倍の売上リターン</span></p>
+            <p class="hero-art__note hero-art__note--model"><span class="hero-art__key">MODEL</span><span class="hero-art__val">獲得ごとの後払い</span></p>
+          </div>
+          <figcaption class="hero-art__cap" id="hero-art-cap"><span class="mono-label">FIG.00</span>かけた広告費の約2倍の売上リターンを目標に、成果報酬型広告で事業の成長に伴走します（写真はイメージ）</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ KINETIC TICKER ============ -->
+    <div class="ticker" data-ticker>
+      <p class="sr-only">Your Sales Growth Partner. JASSNET。成果報酬型広告。約2倍の売上リターンを目標に、成果地点を運用しながら柔軟に調整し、1社1社と伴走します。</p>
+      <div class="ticker__viewport" aria-hidden="true">
+        <div class="ticker__track">
+          <ul class="ticker__group">
+            <li>YOUR SALES GROWTH PARTNER.</li>
+            <li>JASSNET</li>
+            <li>PERFORMANCE-BASED ADVERTISING</li>
+            <li class="ticker__ja">約2倍の売上リターンを目標に</li>
+            <li class="ticker__ja">成果地点を運用しながら柔軟に調整</li>
+            <li class="ticker__ja">1社1社と伴走</li>
+          </ul>
+          <ul class="ticker__group ticker__group--clone">
+            <li>YOUR SALES GROWTH PARTNER.</li>
+            <li>JASSNET</li>
+            <li>PERFORMANCE-BASED ADVERTISING</li>
+            <li class="ticker__ja">約2倍の売上リターンを目標に</li>
+            <li class="ticker__ja">成果地点を運用しながら柔軟に調整</li>
+            <li class="ticker__ja">1社1社と伴走</li>
+          </ul>
+        </div>
+      </div>
+      <button class="ticker__toggle" type="button" aria-pressed="false" data-ticker-toggle>
+        <span class="ticker__toggle-icon" aria-hidden="true"></span>
+        <span class="sr-only" data-ticker-label>流れる帯を一時停止</span>
+      </button>
+    </div>
+
+    <!-- ============ 01 JASSNET ============ -->
+    <section class="section section--jassnet" id="jassnet" aria-labelledby="jassnet-title">
+      <div class="container">
+        <header class="sec-head" data-reveal>
+          <p class="index-label"><span class="index-label__dot" aria-hidden="true"></span>[01 / ASP BUSINESS — JASSNET]</p>
+          <p class="sec-en" aria-hidden="true" data-kinetic>JASSNET</p>
+          <h2 class="sec-title" id="jassnet-title">成果報酬型広告プラットフォーム「JASSNET」</h2>
+        </header>
+
+        <!-- Mission -->
+        <div class="mission" data-reveal>
+          <div class="mission__statement">
+            <p class="mono-label mission__label">MISSION</p>
+            <p class="mission__text">広告主とアフィリエイターの双方に最適な環境を提供し、<em>アフィリエイト市場の健全な発展</em>に貢献する。</p>
+          </div>
+          <div class="mission__policy">
+            <p class="mono-label mission__label">POLICY / 伴走方針</p>
+            <p class="mission__body">かけた広告費の<strong>約2倍の売上がリターン</strong>となることを目標に、1社1社と向き合いながら、成果報酬型広告の成果地点（Web申込・来店・本契約など）や広告費用を、運用しながら柔軟に調整・伴走します。</p>
+            <dl class="mission__facts">
+              <div><dt>BUSINESS</dt><dd>ASP事業「JASSNET」</dd></div>
+              <div><dt>MODEL</dt><dd>成果報酬型広告（獲得ごとの後払い）</dd></div>
+              <div><dt>TARGET</dt><dd>約2倍の売上リターン</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <!-- Interactive Flow -->
+        <div class="flow" data-flow data-reveal>
+          <div class="flow__head">
+            <div>
+              <p class="index-label"><span class="index-label__dot" aria-hidden="true"></span>[01-A / PERFORMANCE FLOW]</p>
+              <h3 class="sub-title">成果報酬フロー図解</h3>
+              <p class="flow__intro">成果地点を切り替え、各ステップを選択すると、JASSNETが運用しながら成果地点や広告費をどう調整・伴走するかを確認できます。</p>
+            </div>
+            <div class="flow__tabs-wrap">
+              <p class="flow__tabs-label" id="flow-point-label">成果地点を選択</p>
+              <div class="flow__tabs" role="tablist" aria-labelledby="flow-point-label">
+                <button class="flow-tab" role="tab" type="button" id="flow-tab-web" aria-selected="true" aria-controls="flow-panel" data-point="web" tabindex="0"><span class="flow-tab__en" aria-hidden="true">01</span>Web申込</button>
+                <button class="flow-tab" role="tab" type="button" id="flow-tab-visit" aria-selected="false" aria-controls="flow-panel" data-point="visit" tabindex="-1"><span class="flow-tab__en" aria-hidden="true">02</span>来店</button>
+                <button class="flow-tab" role="tab" type="button" id="flow-tab-contract" aria-selected="false" aria-controls="flow-panel" data-point="contract" tabindex="-1"><span class="flow-tab__en" aria-hidden="true">03</span>本契約</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="flow__panel" id="flow-panel" role="tabpanel" aria-labelledby="flow-tab-web" tabindex="-1">
+            <p class="flow__point-summary" data-flow-point-summary><span class="flow__point-chip" data-flow-point-name>Web申込</span><span data-flow-point-text>Web上での申込を成果地点とするモデルです。</span></p>
+
+            <div class="flow__diagram" data-flow-diagram>
+              <svg class="flow__lines" aria-hidden="true" focusable="false" data-flow-lines></svg>
+              <div class="flow__steps" role="tablist" aria-label="フローのステップを選択" aria-orientation="horizontal" data-flow-steps>
+                <button class="flow-node" role="tab" type="button" id="flow-step-0" aria-selected="true" aria-controls="flow-detail" data-step="0" tabindex="0">
+                  <span class="flow-node__no">01</span>
+                  <span class="flow-node__glyph flow-node__glyph--ad" aria-hidden="true"><span class="flow-node__glyph-no">01</span><span class="flow-node__glyph-key">AD</span></span>
+                  <span class="flow-node__title">広告主</span>
+                  <span class="flow-node__en" aria-hidden="true">ADVERTISER</span>
+                </button>
+                <button class="flow-node flow-node--hub" role="tab" type="button" id="flow-step-1" aria-selected="false" aria-controls="flow-detail" data-step="1" tabindex="-1">
+                  <span class="flow-node__no">02</span>
+                  <span class="flow-node__glyph flow-node__glyph--hub" aria-hidden="true"><span class="flow-node__glyph-no">02</span><span class="flow-node__glyph-key">ASP</span></span>
+                  <span class="flow-node__title">JASSNET</span>
+                  <span class="flow-node__en" aria-hidden="true">ASP PLATFORM</span>
+                </button>
+                <button class="flow-node" role="tab" type="button" id="flow-step-2" aria-selected="false" aria-controls="flow-detail" data-step="2" tabindex="-1">
+                  <span class="flow-node__no">03</span>
+                  <span class="flow-node__glyph flow-node__glyph--media" aria-hidden="true"><span class="flow-node__glyph-no">03</span><span class="flow-node__glyph-key">MEDIA</span></span>
+                  <span class="flow-node__title">メディア・<br>アフィリエイター</span>
+                  <span class="flow-node__en" aria-hidden="true">MEDIA / AFFILIATE</span>
+                </button>
+                <button class="flow-node" role="tab" type="button" id="flow-step-3" aria-selected="false" aria-controls="flow-detail" data-step="3" tabindex="-1">
+                  <span class="flow-node__no">04</span>
+                  <span class="flow-node__glyph flow-node__glyph--goal" aria-hidden="true"><span class="flow-node__glyph-no">04</span><span class="flow-node__glyph-key">2×</span></span>
+                  <span class="flow-node__title">成果発生・後払い<br>＆約2倍リターン最適化</span>
+                  <span class="flow-node__en" aria-hidden="true">CONVERSION <span data-flow-node-point>— Web申込</span></span>
+                </button>
+              </div>
+            </div>
+
+            <div class="flow__detail" id="flow-detail" role="tabpanel" aria-labelledby="flow-step-0" aria-live="polite" tabindex="0">
+              <div class="flow__detail-no" aria-hidden="true" data-flow-detail-no>01</div>
+              <div class="flow__detail-body">
+                <p class="mono-label" data-flow-detail-en>STEP 01 / ADVERTISER</p>
+                <h4 class="flow__detail-title" data-flow-detail-title>広告主：成果地点を「Web申込」に設定</h4>
+                <p class="flow__detail-text" data-flow-detail-text>売上を伸ばしたい商品・サービスについて、成果地点を「Web申込」として設定します。広告費は獲得1件ごとの後払いのため、成果に対して費用が発生する設計です。</p>
+                <p class="flow__detail-adjust" data-flow-detail-adjust><span class="flow__adjust-label">ADJUST</span><span data-flow-detail-adjust-text>「売上を上げたいが広告費が足りない」「売上は伸びているが広告費が足りない」といった課題を起点に、1社1社の状況に合わせて設計します。</span></p>
+              </div>
+              <dl class="flow__meta">
+                <div><dt>成果地点</dt><dd data-flow-meta-point>Web申込</dd></div>
+                <div><dt>費用</dt><dd>獲得ごとの後払い</dd></div>
+                <div><dt>目標</dt><dd>約2倍の売上リターン</dd></div>
+                <div><dt>条件変更</dt><dd>運用しながら変更可能</dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Features -->
+        <div class="paper-container features" data-reveal>
+          <div class="features__head">
+            <p class="index-label"><span class="index-label__dot" aria-hidden="true"></span>[01-B / 4 FEATURES]</p>
+            <h3 class="sub-title">成果報酬型広告の4つの特徴</h3>
+          </div>
+          <ol class="features__grid">
+            <li class="feature-card">
+              <figure class="feature-card__media">
+                <img class="feature-card__img" src="assets/feature-01-analytics.webp" width="1024" height="683" alt="デスクの上で、アクセス解析の画面を表示したスマートフォンとノート、万年筆、ノートパソコン（イメージ写真）。" loading="lazy" decoding="async">
+                <span class="feature-card__fig mono-label" aria-hidden="true">FIG.01-B/01</span>
+              </figure>
+              <div class="feature-card__top">
+                <span class="feature-card__no">01</span>
+              </div>
+              <h4 class="feature-card__title">リターンが明確になる</h4>
+              <p class="feature-card__text">獲得1件ごとの後払い。約2倍の売上リターンに向けて、広告費を調整できます。</p>
+              <p class="feature-card__tag mono-label">PAY PER ACQUISITION</p>
+            </li>
+            <li class="feature-card">
+              <figure class="feature-card__media">
+                <img class="feature-card__img" src="assets/feature-02-media.jpg" width="960" height="640" alt="白いデスクに並ぶノートパソコン、スマートフォン、ノートを真上から見たところ。" loading="lazy" decoding="async">
+                <span class="feature-card__fig mono-label" aria-hidden="true">FIG.01-B/02</span>
+              </figure>
+              <div class="feature-card__top">
+                <span class="feature-card__no">02</span>
+              </div>
+              <h4 class="feature-card__title">集客チャネルを増やせる</h4>
+              <p class="feature-card__text">多数のメディアと、数千〜数万フォロワー規模のアフィリエイターを通じて訴求できます。</p>
+              <p class="feature-card__tag mono-label">MULTI-CHANNEL REACH</p>
+            </li>
+            <li class="feature-card">
+              <figure class="feature-card__media">
+                <img class="feature-card__img" src="assets/feature-03-planning.jpg" width="960" height="641" alt="2台のノートパソコンと企画書を囲み、ペンを手に打ち合わせをする人々の手元。" loading="lazy" decoding="async">
+                <span class="feature-card__fig mono-label" aria-hidden="true">FIG.01-B/03</span>
+              </figure>
+              <div class="feature-card__top">
+                <span class="feature-card__no">03</span>
+              </div>
+              <h4 class="feature-card__title">成果地点の条件を運用しながら変更可能</h4>
+              <p class="feature-card__text">Web申込・来店・本契約など、成果地点の条件を運用しながら変更できます。</p>
+              <p class="feature-card__tag mono-label">FLEXIBLE CONVERSION POINT</p>
+            </li>
+            <li class="feature-card">
+              <figure class="feature-card__media">
+                <img class="feature-card__img" src="assets/feature-04-sns.webp" width="1024" height="683" alt="コーヒーカップを片手に、スマートフォンでSNSを閲覧する人の手元。" loading="lazy" decoding="async">
+                <span class="feature-card__fig mono-label" aria-hidden="true">FIG.01-B/04</span>
+              </figure>
+              <div class="feature-card__top">
+                <span class="feature-card__no">04</span>
+              </div>
+              <h4 class="feature-card__title">第三者視点での訴求</h4>
+              <p class="feature-card__text">購入・契約時にSNS口コミが影響する割合は<strong class="tnum">55%</strong>。第三者の視点から商品・サービスの魅力を伝えます。</p>
+              <p class="feature-card__tag mono-label">THIRD-PARTY VOICE</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- 5 Effects -->
+        <div class="effects" data-reveal>
+          <div class="effects__head">
+            <p class="index-label"><span class="index-label__dot" aria-hidden="true"></span>[01-C / 5 EFFECTS]</p>
+            <h3 class="sub-title">期待できる5つの効果</h3>
+          </div>
+          <ol class="effects__grid">
+            <li class="effect" data-mark="01">
+              <div class="effect__top"><span class="effect__no">E/01</span>
+                <span class="effect__shape effect__shape--1" aria-hidden="true"></span></div>
+              <p class="effect__title">売上（利益）拡大</p>
+              <p class="effect__en" lang="en">SALES &amp; PROFIT</p>
+            </li>
+            <li class="effect" data-mark="02">
+              <div class="effect__top"><span class="effect__no">E/02</span>
+                <span class="effect__shape effect__shape--2" aria-hidden="true"></span></div>
+              <p class="effect__title">販路拡大</p>
+              <p class="effect__en" lang="en">CHANNEL EXPANSION</p>
+            </li>
+            <li class="effect" data-mark="03">
+              <div class="effect__top"><span class="effect__no">E/03</span>
+                <span class="effect__shape effect__shape--3" aria-hidden="true"></span></div>
+              <p class="effect__title">認知拡大</p>
+              <p class="effect__en" lang="en">AWARENESS</p>
+            </li>
+            <li class="effect" data-mark="04">
+              <div class="effect__top"><span class="effect__no">E/04</span>
+                <span class="effect__shape effect__shape--4" aria-hidden="true"></span></div>
+              <p class="effect__title">ブランディング</p>
+              <p class="effect__en" lang="en">BRANDING</p>
+            </li>
+            <li class="effect" data-mark="05">
+              <div class="effect__top"><span class="effect__no">E/05</span>
+                <span class="effect__shape effect__shape--5" aria-hidden="true"></span></div>
+              <p class="effect__title">CPA改善</p>
+              <p class="effect__en" lang="en">CPA OPTIMIZATION</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Portal banner -->
+        <aside class="portal" aria-labelledby="portal-title" data-reveal>
+          <div class="portal__art">
+            <img class="portal__img" src="assets/jassnet-portal.webp" width="1024" height="683" alt="" loading="lazy" decoding="async">
+          </div>
+          <p class="portal__word" aria-hidden="true">JASSNET</p>
+          <div class="portal__body">
+            <p class="index-label index-label--invert"><span class="index-label__dot" aria-hidden="true"></span>[01-D / OFFICIAL PORTAL]</p>
+            <h3 class="portal__title" id="portal-title">JASSNET 公式ポータル</h3>
+            <p class="portal__text">広告主様・メディア／アフィリエイター様は、ASPポータル（JASSNETログイン）からご利用ください。</p>
+            <p class="portal__url mono-label">https://asp.jass-inc.com/</p>
+          </div>
+          <a class="btn btn--coral" href="https://asp.jass-inc.com/" target="_blank" rel="noopener noreferrer">
+            <span>JASSNETログイン ↗</span><span class="sr-only">（新しいタブで開きます）</span>
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ 02 MARKET DATA ============ -->
+    <section class="section section--market" id="market" aria-labelledby="market-title">
+      <div class="container">
+        <header class="sec-head" data-reveal>
+          <p class="index-label"><span class="index-label__dot" aria-hidden="true"></span>[02 / VERIFIED MARKET DATA]</p>
+          <p class="sec-en" aria-hidden="true" data-kinetic>MARKET DATA</p>
+          <h2 class="sec-title" id="market-title">検証済み市場データ</h2>
+          <p class="sec-lead">成果報酬型広告を取り巻く、国内アフィリエイト市場の規模・構造・健全化の動きです。</p>
+        </header>
+
+        <div class="market-grid">
+          <!-- Market size chart -->
+          <figure class="data-card data-card--chart" data-reveal>
+            <p class="index-label"><span class="index-label__dot" aria-hidden="true"></span>[M/01 · MARKET SIZE]</p>
+            <figcaption class="data-card__title">国内アフィリエイト市場規模推移</figcaption>
+            <div class="bars">
+              <div class="bars__values">
+                <div class="bars__value">
+                  <p class="stat"><span class="tnum">4,116</span><span class="stat__unit">億円</span></p>
+                  <p class="badge badge--down"><span aria-hidden="true">前年比 ▲7.3%</span><span class="sr-only">前年比7.3%減</span></p>
+                </div>
+                <div class="bars__value">
+                  <p class="stat"><span class="tnum">5,639</span><span class="stat__unit">億円</span></p>
+                  <p class="badge badge--forecast">予測値</p>
+                </div>
+              </div>
+              <div class="bars__plot" aria-hidden="true">
+                <div class="bars__col"><span class="bar bar--actual bar-grow" style="--v: 68.6%"></span></div>
+                <div class="bars__col"><span class="bar bar--forecast bar-grow bar-grow--late" style="--v: 94.0%"></span></div>
+                <span class="bars__axis">0</span>
+                <span class="bars__axis bars__axis--max">6,000</span>
+              </div>
+              <div class="bars__labels">
+                <p>2023年</p>
+                <p>2026年（予測）</p>
+              </div>
+            </div>
+            <p class="data-card__note">※棒の高さは同一スケール（0〜6,000億円）で比較。2026年は予測値のため斜線で表示しています。</p>
+          </figure>
+
+          <!-- CAGR independent note -->
+          <aside class="data-card data-card--cagr" aria-labelledby="cagr-title" data-reveal>
+            <p class="index-label"><span class="index-label__dot" aria-hidden="true"></span>[M/02 · CAGR — INDEPENDENT NOTE]</p>
+            <h3 class="data-card__title" id="cagr-title">2023〜2026年 年平均成長率（CAGR）</h3>
+            <p class="stat stat--xl"><span class="stat__pre" lang="en">CAGR</span><span class="tnum">10.0</span><span class="stat__unit">%</span></p>
+            <div class="note-box" role="note">
+              <p class="note-box__label">独立注記</p>
+              <p>CAGR 10.0% は<strong>出典記載の予測値</strong>です。4,116億円→5,639億円の単純3年複利は計算上約11.1%となるため、2値の差分から算出した値ではなく、出典記載の予測値として独立して注記しています。</p>
+            </div>
+          </aside>
+
+          <!-- SNS 55% ring -->
+          <figure class="data-card data-card--ring" data-reveal>
+            <p class="index-label"><span class="index-label__dot" aria-hidden="true"></span>[M/03 · SOCIAL PROOF]</p>
+            <div class="ring">
+              <div class="ring__gauge" style="--value: 55" aria-hidden="true"></div>
+              <span class="ring__ticks" aria-hidden="true"></span>
+              <p class="ring__center stat"><span class="tnum">55</span><span class="stat__unit">%</span></p>
+            </div>
+            <figcaption class="data-card__title data-card__title--center">購入・契約時に<br>SNS口コミが影響する割合</figcaption>
+          </figure>
+
+          <!-- Ecosystem & revenue -->
+          <div class="data-card data-card--eco" data-reveal>
+            <div class="eco">
+              <div class="eco__group">
+                <p class="index-label"><span class="index-label__dot" aria-hidden="true"></span>[M/04 · ECOSYSTEM SCALE]</p>
+                <dl class="eco__list">
+                  <div class="eco__item">
+                    <dt>ASP全体登録サイト数</dt>
+                    <dd class="stat"><span class="tnum">200</span><span class="stat__unit">万サイト</span></dd>
+                  </div>
+                  <div class="eco__item">
+                    <dt>全体のアフィリエイター数</dt>
+                    <dd class="stat"><span class="tnum">500</span><span class="stat__unit">万人</span></dd>
+                  </div>
+                </dl>
+              </div>
+              <div class="eco__group">
+                <p class="index-label"><span class="index-label__dot" aria-hidden="true"></span>[M/05 · REVENUE STRUCTURE]</p>
+                <dl class="eco__list">
+                  <div class="eco__item">
+                    <dt>アフィリエイター全体の平均収益</dt>
+                    <dd class="stat"><span class="tnum">5</span><span class="stat__unit">万円</span></dd>
+                  </div>
+                  <div class="eco__item eco__item--accent">
+                    <dt>上位1%アフィリエイターの月収</dt>
+                    <dd class="stat"><span class="tnum">100</span><span class="stat__unit">万円</span></dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </div>
+
+          <!-- Regulation band -->
+          <div class="data-card data-card--reg" data-reveal>
+            <div class="reg__head">
+              <p class="index-label"><span class="index-label__dot" aria-hidden="true"></span>[M/06 · REGULATION &amp; MARKET HEALTH]</p>
+              <h3 class="data-card__title">法規制・市場健全化の背景</h3>
+            </div>
+            <ul class="reg__badges">
+              <li class="reg-badge"><span class="reg-badge__no">R1</span>消費者庁ガイドライン強化</li>
+              <li class="reg-badge"><span class="reg-badge__no">R2</span>ステルスマーケティング規制法</li>
+              <li class="reg-badge"><span class="reg-badge__no">R3</span>景品表示法</li>
+              <li class="reg-badge"><span class="reg-badge__no">R4</span>薬機法の整備</li>
+            </ul>
+            <p class="reg__text">アフィリエイト市場では、法規制・ガイドラインの整備による健全化が進んでいます。JASSNETは「広告主とアフィリエイターの双方に最適な環境を提供し、アフィリエイト市場の健全な発展に貢献する」ことをミッションに掲げています。</p>
+          </div>
+        </div>
+        <p class="market__source">※掲載数値は検証済みの市場データに基づきます。予測値は将来の市場規模を保証するものではありません。</p>
+      </div>
+    </section>
+
+    <!-- ============ 03 WORKS ============ -->
+    <section class="section section--works" id="works" aria-labelledby="works-title">
+      <div class="container">
+        <header class="sec-head" data-reveal>
+          <p class="index-label"><span class="index-label__dot" aria-hidden="true"></span>[03 / WORKS]</p>
+          <p class="sec-en" aria-hidden="true" data-kinetic>WORKS</p>
+          <h2 class="sec-title" id="works-title">取引事例</h2>
+        </header>
+        <div class="works-intro" data-reveal>
+          <h3 class="works-intro__title">導入・取引事例について<span class="works-intro__tag">公式未公開・個別ご案内</span></h3>
+          <p>導入企業名・ロゴ・個別の成果数値などの事例情報は、現在公式には公開していません。成果地点モデル別の取り組みについては、個別のご相談の際にご案内いたします。</p>
+        </div>
+        <ul class="works-grid" data-works-root aria-label="成果地点モデル別の事例枠"></ul>
+        <noscript><p class="works-noscript">成果地点モデル別の事例枠（Web申込モデル／来店モデル／本契約モデル）は公開準備中です。個別相談にてご案内いたします。</p></noscript>
+        <div class="works-cta" data-reveal>
+          <p>事例の詳細は、個別のご相談にてご案内します。</p>
+          <a class="btn btn--outline" href="#contact"><span>事例について相談する</span><span class="btn__badge btn__badge--coral" aria-hidden="true"><span class="btn__glyph">→</span></span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 NEWS ============ -->
+    <section class="section section--news" id="news" aria-labelledby="news-title">
+      <div class="container news-layout">
+        <header class="sec-head sec-head--side" data-reveal>
+          <p class="index-label"><span class="index-label__dot" aria-hidden="true"></span>[04 / NEWS]</p>
+          <p class="sec-en" aria-hidden="true" data-kinetic>NEWS</p>
+          <h2 class="sec-title" id="news-title">お知らせ</h2>
+        </header>
+        <div class="news-body" data-reveal>
+          <ul class="news-list" data-news-root></ul>
+          <noscript><p>株式会社JASSは2024年6月に設立しました。</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 COMPANY ============ -->
+    <section class="section section--company" id="company" aria-labelledby="company-title">
+      <div class="container">
+        <header class="sec-head" data-reveal>
+          <p class="index-label"><span class="index-label__dot" aria-hidden="true"></span>[05 / COMPANY]</p>
+          <p class="sec-en" aria-hidden="true" data-kinetic>COMPANY</p>
+          <h2 class="sec-title" id="company-title">会社概要</h2>
+        </header>
+        <div class="company-layout">
+          <div class="bizcard" aria-hidden="true" data-reveal>
+            <div class="bizcard__back"></div>
+            <div class="bizcard__front">
+              <span class="wordmark wordmark--card"><span class="wordmark__text">JASS<span class="wordmark__dot"></span><span class="wordmark__sub">, inc.</span></span></span>
+              <p class="bizcard__tag" lang="en">Your Sales Growth Partner.</p>
+              <div class="bizcard__foot">
+                <p>株式会社JASS</p>
+                <p class="mono-label">JAPAN ALL SYSTEM SERVICE</p>
+              </div>
+            </div>
+          </div>
+          <dl class="corp-table" data-reveal>
+            <div class="corp-table__row"><dt>社名</dt><dd>株式会社JASS<span class="corp-table__sub">JASS, inc. / Japan All System Service / 日本総合システムサービス</span></dd></div>
+            <div class="corp-table__row"><dt>タグライン</dt><dd lang="en">Your Sales Growth Partner.</dd></div>
+            <div class="corp-table__row"><dt>代表取締役</dt><dd>志野 勝登</dd></div>
+            <div class="corp-table__row"><dt>設立</dt><dd class="tnum">2024年6月</dd></div>
+            <div class="corp-table__row"><dt>資本金</dt><dd class="tnum">500万円</dd></div>
+            <div class="corp-table__row"><dt>法人番号</dt><dd class="tnum">3011001162825</dd></div>
+            <div class="corp-table__row"><dt>東京本社</dt><dd>〒150-0011<br>東京都渋谷区東3丁目22-14 グランファースト恵比寿 1F</dd></div>
+            <div class="corp-table__row"><dt>大阪支社</dt><dd>大阪府大阪市西区江之子島2丁目1-37 4412</dd></div>
+            <div class="corp-table__row"><dt>電話番号</dt><dd><a class="text-link tnum" href="tel:05017215801">050-1721-5801</a></dd></div>
+            <div class="corp-table__row"><dt>メールアドレス</dt><dd class="corp-table__mail"><a class="text-link" href="mailto:contact@jass-inc.com">contact@jass-inc.com</a><button class="copy-btn" type="button" data-copy="contact@jass-inc.com" data-copy-label="メールアドレス"><span class="copy-btn__icon" aria-hidden="true"></span><span data-copy-text>コピー</span><span class="sr-only">：contact@jass-inc.com をコピー</span></button></dd></div>
+            <div class="corp-table__row"><dt>事業内容</dt><dd>ASP事業「JASSNET」（成果報酬型広告プラットフォーム運営）</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 CONTACT ============ -->
+    <section class="section section--contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="sec-head" data-reveal>
+          <p class="index-label"><span class="index-label__dot" aria-hidden="true"></span>[06 / CONTACT]</p>
+          <p class="sec-en" aria-hidden="true" data-kinetic>CONTACT</p>
+          <h2 class="sec-title" id="contact-title">お問い合わせ・ご相談</h2>
+          <p class="sec-lead">広告出稿・JASSNET導入のご相談から、メディア・アフィリエイター提携まで、お気軽にご連絡ください。</p>
+        </header>
+
+        <div class="contact-layout">
+          <form class="contact-form" id="contact-form" novalidate data-contact-form aria-describedby="form-notice">
+            <p class="form-notice" id="form-notice"><span class="form-notice__icon" aria-hidden="true">i</span><span>このフォームはメール作成を補助するものです。ページから直接送信はされません。入力内容をもとに、お使いのメールアプリで <strong>contact@jass-inc.com</strong> 宛の文面を作成するか、文面をコピーしてお送りください。</span></p>
+
+            <fieldset class="field field--radio">
+              <legend class="field__label">ご相談種別<span class="req">必須</span></legend>
+              <div class="pills">
+                <label class="pill"><input type="radio" name="type" value="広告出稿・JASSNET導入のご相談" checked><span>広告出稿・JASSNET導入のご相談</span></label>
+                <label class="pill"><input type="radio" name="type" value="メディア・アフィリエイター提携"><span>メディア・アフィリエイター提携</span></label>
+                <label class="pill"><input type="radio" name="type" value="既存取引先・運用調整のご連絡"><span>既存取引先・運用調整のご連絡</span></label>
+                <label class="pill"><input type="radio" name="type" value="その他お問い合わせ"><span>その他お問い合わせ</span></label>
+              </div>
+            </fieldset>
+
+            <div class="field-row">
+              <div class="field">
+                <label class="field__label" for="f-company">貴社名<span class="opt">任意</span></label>
+                <input class="field__input" id="f-company" name="company" type="text" autocomplete="organization" placeholder="例）株式会社〇〇">
+              </div>
+              <div class="field">
+                <label class="field__label" for="f-name">お名前<span class="req">必須</span></label>
+                <input class="field__input" id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+                <p class="field__error" id="f-name-err" hidden></p>
+              </div>
+            </div>
+            <div class="field">
+              <label class="field__label" for="f-email">メールアドレス<span class="req">必須</span></label>
+              <input class="field__input" id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="f-email-err">
+              <p class="field__error" id="f-email-err" hidden></p>
+            </div>
+            <div class="field">
+              <label class="field__label" for="f-message">ご相談内容<span class="req">必須</span></label>
+              <textarea class="field__input field__input--area" id="f-message" name="message" rows="6" required aria-describedby="f-message-hint f-message-err"></textarea>
+              <p class="field__hint" id="f-message-hint">商材・サービスの概要、ご検討中の成果地点（Web申込・来店・本契約など）があればご記入ください。</p>
+              <p class="field__error" id="f-message-err" hidden></p>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn--primary" type="button" data-action="mailto">
+                <span>メールアプリで作成する</span>
+                <span class="btn__badge" aria-hidden="true"><span class="icon-mail"></span></span>
+              </button>
+              <button class="btn btn--outline" type="button" data-action="copy">
+                <span>お問い合わせ文面をコピー</span>
+                <span class="btn__badge btn__badge--coral" aria-hidden="true"><span class="icon-copy"></span></span>
+              </button>
+            </div>
+            <div class="form-status" role="status" aria-live="polite" data-form-status></div>
+            <div class="form-fallback" data-form-fallback hidden>
+              <label class="field__label" for="f-fallback">お問い合わせ文面（手動でコピーしてください）</label>
+              <textarea class="field__input field__input--area" id="f-fallback" rows="10" readonly></textarea>
+            </div>
+          </form>
+
+          <aside class="direct" aria-labelledby="direct-title">
+            <div class="direct__card">
+              <p class="index-label index-label--invert"><span class="index-label__dot" aria-hidden="true"></span>[DIRECT CONTACT]</p>
+              <h3 class="direct__title" id="direct-title">直接のご連絡</h3>
+              <ul class="direct__list">
+                <li class="direct__item">
+                  <span class="mono-label">TEL</span>
+                  <a class="direct__value tnum" href="tel:05017215801">050-1721-5801</a>
+                </li>
+                <li class="direct__item">
+                  <span class="mono-label">MAIL</span>
+                  <a class="direct__value direct__value--mail" href="mailto:contact@jass-inc.com">contact@jass-inc.com</a>
+                  <button class="copy-btn copy-btn--invert" type="button" data-copy="contact@jass-inc.com" data-copy-label="メールアドレス"><span class="copy-btn__icon" aria-hidden="true"></span><span data-copy-text>アドレスをコピー</span><span class="sr-only">：contact@jass-inc.com</span></button>
+                </li>
+                <li class="direct__item">
+                  <span class="mono-label">PORTAL</span>
+                  <a class="btn btn--coral btn--block" href="https://asp.jass-inc.com/" target="_blank" rel="noopener noreferrer"><span>JASSNETログイン ↗</span><span class="sr-only">（新しいタブで開きます）</span></a>
+                </li>
+              </ul>
+            </div>
+            <div class="direct__office">
+              <p class="mono-label">TOKYO HQ</p>
+              <p>〒150-0011 東京都渋谷区東3丁目22-14<br>グランファースト恵比寿 1F</p>
+              <p class="mono-label">OSAKA BRANCH</p>
+              <p>大阪府大阪市西区江之子島2丁目1-37 4412</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer__giant" aria-hidden="true" lang="en">YOUR SALES <span class="footer__giant-outline">GROWTH</span> PARTNER<span class="footer__giant-dot">.</span></p>
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="wordmark wordmark--invert"><span class="wordmark__text">JASS<span class="wordmark__dot" aria-hidden="true"></span><span class="wordmark__sub">, inc.</span></span></span>
+          <p>株式会社JASS<br><span lang="en">Japan All System Service</span></p>
+          <p class="footer__addr">〒150-0011 東京都渋谷区東3丁目22-14 グランファースト恵比寿 1F</p>
+          <p class="footer__addr">TEL <a href="tel:05017215801" class="tnum">050-1721-5801</a></p>
+        </div>
+        <nav class="footer__nav" aria-label="サイト内リンク">
+          <p class="mono-label">SITEMAP</p>
+          <ul>
+            <li><a href="#jassnet">JASSNET</a></li>
+            <li><a href="#market">市場データ</a></li>
+            <li><a href="#works">取引事例</a></li>
+            <li><a href="#news">お知らせ</a></li>
+            <li><a href="#company">会社概要</a></li>
+            <li><a href="#contact">お問い合わせ</a></li>
+          </ul>
+        </nav>
+        <nav class="footer__nav" aria-label="公式リンク">
+          <p class="mono-label">OFFICIAL LINKS</p>
+          <ul>
+            <li><a href="https://www.jass-inc.com/" target="_blank" rel="noopener noreferrer">コーポレートサイト<span aria-hidden="true"> ↗</span><span class="sr-only">（新しいタブで開きます）</span></a></li>
+            <li><a href="https://asp.jass-inc.com/" target="_blank" rel="noopener noreferrer">ASPポータル（JASSNETログイン）<span aria-hidden="true"> ↗</span><span class="sr-only">（新しいタブで開きます）</span></a></li>
+            <li><a href="https://www.jass-inc.com/プライバシーポリシー" target="_blank" rel="noopener noreferrer">プライバシーポリシー<span aria-hidden="true"> ↗</span><span class="sr-only">（新しいタブで開きます）</span></a></li>
+            <li><a href="https://www.jass-inc.com/affiliate-terms" target="_blank" rel="noopener noreferrer">利用規約（メディア・アフィリエイター）<span aria-hidden="true"> ↗</span><span class="sr-only">（新しいタブで開きます）</span></a></li>
+            <li><a href="https://www.jass-inc.com/advertiser-terms" target="_blank" rel="noopener noreferrer">利用規約（広告主）<span aria-hidden="true"> ↗</span><span class="sr-only">（新しいタブで開きます）</span></a></li>
+            <li><a href="https://www.jass-inc.com/ブログ" target="_blank" rel="noopener noreferrer">ブログ<span aria-hidden="true"> ↗</span><span class="sr-only">（新しいタブで開きます）</span></a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <p><small>© JASS, inc.</small></p>
+        <p class="mono-label">法人番号 <span class="tnum">3011001162825</span></p>
+        <a class="footer__top" href="#top"><span>PAGE TOP</span><span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+</body>
+</html>
